@@ -1,0 +1,14 @@
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\bin\Debug\net10.0\LABA_3.exe
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\bin\Debug\net10.0\LABA_3.deps.json
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\bin\Debug\net10.0\LABA_3.runtimeconfig.json
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\bin\Debug\net10.0\LABA_3.dll
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\bin\Debug\net10.0\LABA_3.pdb
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\obj\Debug\net10.0\LABA_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\obj\Debug\net10.0\LABA_3.AssemblyInfoInputs.cache
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\obj\Debug\net10.0\LABA_3.AssemblyInfo.cs
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\obj\Debug\net10.0\LABA_3.csproj.CoreCompileInputs.cache
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\obj\Debug\net10.0\LABA_3.dll
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\obj\Debug\net10.0\refint\LABA_3.dll
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\obj\Debug\net10.0\LABA_3.pdb
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\obj\Debug\net10.0\LABA_3.genruntimeconfig.cache
+C:\Users\xrt71\source\repos\LABA_3\LABA_3\obj\Debug\net10.0\ref\LABA_3.dll
